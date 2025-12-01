@@ -18,8 +18,7 @@ Notes
 This is just a small project for fun. Expect bugs, weird movement, and cursed physics.
 
 How to Play
-
-(You can fill this in depending on how players open or run the game.)
+You can either just download the file or wait till i use netlify
 
 the rest of this is screen shots so yea
 <img width="1037" height="611" alt="Screenshot 2025-12-01 092937" src="https://github.com/user-attachments/assets/f36be430-f917-4229-812e-8d195be6cafa" />
